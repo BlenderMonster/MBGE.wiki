@@ -17,3 +17,20 @@ Provides some often used evaluation operations with connected sensors.
 ;bodies
 ;A collection with bodies from all connected sensors' bodies (usually message sensors)
 
+----
+Example
+<pre>
+from mutil import sensors
+
+def demonstrateMutil():
+    if not sensors.onePositive:
+        return
+
+    print("hitObjects are", sensors.hitObjects)
+    print("hitPositions are", sensors.hitPositions)
+    print("Received bodies are", sensors.bodies)
+
+    if not sensors.allPositive:
+        return
+    print("I feel like an AND controller")
+</pre>
