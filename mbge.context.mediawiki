@@ -7,15 +7,13 @@ Context wraps the attributes related to the context of the current controller.
 * _scenes_ - all loaded scenes
 * _findScenes(scenename)_ - searching for a loaded scene by scene name
 
-
-***
+---
 
 example code:
 
-`import context`
- 
-`sensors = context.controller.sensors`
-
-`owner = context.owner`
-
+<pre>
+from mbge import context
+sensors = context.controller.sensors
+owner = context.owner
+</pre>
 
