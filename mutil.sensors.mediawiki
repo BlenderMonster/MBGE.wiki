@@ -15,7 +15,7 @@ Provides some often used evaluation operations with connected sensors.
 :A collection with hit positions from all connected sensors' hitObject.
 
 ;bodies
-;A collection with bodies from all connected sensors' bodies (usually message sensors)
+:A collection with bodies from all connected sensors' bodies (usually message sensors)
 
 ----
 Example
