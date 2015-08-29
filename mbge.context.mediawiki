@@ -2,15 +2,14 @@
 
 Context wraps the attributes related to the context of the current controller. 
 
-* _controller_ - the logic controller executing the python code
-* _scene_ - the scene the object with the current controller is residing in
-* _scenes_ - all loaded scenes
-* _findScenes(scenename)_ - searching for a loaded scene by scene name
+* __controller__ - the logic controller executing the python code
+* __scene__ - the scene the object with the current controller is residing in
+* __scenes__ - all loaded scenes
+* __findScenes(scenename)__ - searching for a loaded scene by scene name
 
 ---
 
 example code:
-
 <pre>
 from mbge import context
 sensors = context.controller.sensors
