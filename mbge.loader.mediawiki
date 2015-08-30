@@ -1,0 +1,43 @@
+;loadFile(blendFileName, dataBlockType, **flags)
+:Dynamically loads blender data from a file.
+flags:
+;load_actions
+:True: Search for and load all actions in a given Scene
+;verbose
+:True: Print debugging information
+;load_scripts
+:True: Load text datablocks as well
+;async
+:True: Asynchronous loading - DATA_BLOCK_SCENE only
+
+;injectData(libraryName, dataBlockType, data, **flags)
+: Injects blender data into the scene from provided data.
+flags:
+;load_actions
+:True: Search for and load all actions in a given Scene
+;verbose
+:True: Print debugging information
+;load_scripts
+:True: Load text datablocks as well
+;async
+:True: Asynchronous loading - DATA_BLOCK_SCENE only
+
+;copyMesh(targetLibraryName, meshNames)
+:Copies the meshes referred by mesh names. The new meshes get new unique names.
+:returns a list of mesh proxies
+
+
+;unload(libraryName)
+:Unloads the library of the given name.
+
+;usedLibraryNames
+:The names of the currently loaded libraries (read-only)
+
+----
+
+example code:
+<pre>
+from mbge import loader
+
+loadFile("//demoLibrary.blend", DATA_BLOCK_SCENE, async=True)
+</pre>
