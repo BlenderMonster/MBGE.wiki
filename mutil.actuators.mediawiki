@@ -1,5 +1,3 @@
-=mutil.actuators=
-
 Provides some often used operations on connected actuators.
 
 ;activateAll
