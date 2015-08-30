@@ -1,5 +1,3 @@
-=mutil.sensors=
-
 Provides some often used evaluation operations with connected sensors.
 
 ;allPositive
