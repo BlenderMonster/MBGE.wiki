@@ -1,7 +1,3 @@
-=mbge.context=
-
-Context wraps the attributes related to the context of the current controller. 
-
 ;controller
 :the logic controller executing the python code
 ;scene
