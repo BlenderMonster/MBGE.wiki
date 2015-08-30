@@ -15,8 +15,8 @@ flags:
 *async:True - Asynchronous loading - DATA_BLOCK_SCENE only
 
 ;copyMesh(targetLibraryName, meshNames)
-:Copies the meshes referred by mesh names. The new meshes get new unique names.
-:returns a list of mesh proxies
+:Copies the meshes referred by mesh names. 
+:returns a list of KX_MeshProxy with new unique names.
 
 
 ;unload(libraryName)
