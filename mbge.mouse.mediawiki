@@ -1,0 +1,27 @@
+Provides access to common mouse functions.
+
+;x
+:The mouse cursor position x axis in pixels.
+
+;y
+:The mouse cursor position y axis in pixels.
+
+;visible
+:True - if the system mouse cursor is shown.
+
+;events
+:All current mouse events (readonly).
+
+----
+Example
+<pre>
+mbge import mouse
+from mutils import sensors
+
+def demonstrateMutil():
+    if not sensors.onePositive:
+        return
+
+    mouse.visible = True
+    print("y,x:", mouse.x, mouse.y)
+</pre>
