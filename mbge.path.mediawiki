@@ -1,0 +1,21 @@
+Provides access to file paths.
+
+;expandPath(path)
+:Converts a blender internal path into a proper file system path.
+
+;getBlendFiles(path = "//")
+:Returns a list of all blend files in the provided path.
+
+----
+Example
+<pre>
+mbge import path
+from mutils import sensors
+
+def demonstrateMbge():
+    if not sensors.onePositive:
+        return
+
+    print("current path is", path.expandPath("//"))
+    print("blend files in that path are", path.getBlendFiles())
+</pre>
