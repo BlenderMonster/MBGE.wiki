@@ -27,13 +27,13 @@ Provides access to the game logic settings.
 ----
 Example
 <pre>
-mbge import logic
+mbge import render
 from mutils import sensors
 
-def demonstrateMutil():
+def demonstrateMbge():
     if not sensors.onePositive:
         return
 
-    print("The wanted frame rate is", logic.frameRate)
-    print("The average frame rate is", logic.averageFrameRate)
+    print("window size is", render.width, render.height)
+    print("on a screen of size", render.displayWidth, render.displayHeight)
 </pre>
