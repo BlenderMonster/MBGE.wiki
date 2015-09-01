@@ -43,11 +43,11 @@ Example
 mbge import physics, context
 from mutils import sensors
 
-def demonstrateMbge():
+def demonstratePositionAndAlignToGround():
     if not sensors.onePositive:
         return
 
-    uvFaceHit = detectUvFaceHit((0,0,+10), (0,0,-10), 20, property="ground", xray=True)
+    uvFaceHit = detectUvFaceHit((0,0,+10), (0,0,-10), property="ground", xray=True)
 
     print("hit",uvFaceHit)
     context.owner.worldPosition = uvFaceHit.position
