@@ -1,0 +1,21 @@
+Provides access to the stereo display settings.
+
+;focalLength
+:TThe focal length for stereo mode.
+
+;eyeSeparation
+:The eye separation for stereo mode.
+
+----
+Example
+<pre>
+mbge import stereo
+from mutils import sensors
+
+def demonstrateMbge():
+    if not sensors.onePositive:
+        return
+
+    print("focal length is", stereo.focalLength)
+    print("eye separation is", stereo.eyeSeparation)
+</pre>
