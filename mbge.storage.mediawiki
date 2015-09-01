@@ -1,0 +1,29 @@
+Provides a container and persistence operations.
+
+;storedContent
+:A container to store savable data.
+
+;loadFromFile()
+:Loads data from file into stored content.
+
+;saveToFile()
+:Saves the data from stored content to file.
+
+----
+Example
+<pre>
+mbge import storage
+from mutils import sensors
+
+def demonstrateMbge():
+    if not sensors.onePositive:
+        return
+
+    storage.loadFromFile()
+
+    print("stored title is", storage.get("title", "nothing stored"))
+    storage["title"] = "A title to be stored"
+    storage.saveToFile()
+
+    print("stop this game and start it again")
+</pre>
