@@ -1,0 +1,55 @@
+provides access to the physics settings
+including face detection.
+
+;gravity
+:The current gravity. Can only be returned when explicitly set with this property. Otherwise it returns None.
+
+;maxFrames
+:The maximum number of physics frames per render frame.
+
+;frameRate
+:The physics update frequency per second.'
+
+;detectHit(start, towards, distance=0, **flags)
+;detectFaceHit(start, towards, distance=0, **flags)
+;def detectUvFaceHit(self, sourcePosition, targetPosition, distance, **flags):
+:Detects the cross point of an imaginary line from "start" towards "towards" and the first face the line crosses. The distance to measure can be modified via the "distance" parameter. If not set the measure ends at "towards". Returns an Hit/FaceHit/UvFaceHit object. 
+* property= property name that an hit object needs to have
+* normalDirection=NORMAL_TOWARDS_SOURCE or NORMAL_FACE_NORMAL
+* xray=True - ignores faces of objects without filter property. 
+* xray=False - faces of objects without filter property block the measure
+
+;Hit
+* object
+* position
+* normal
+
+;FaceHit
+* object
+* position
+* normal
+* face
+
+;UvFaceHit
+* object
+* position
+* normal
+* face
+* uv
+
+----
+Example
+<pre>
+mbge import physics, context
+from mutils import sensors
+
+def demonstrateMbge():
+    if not sensors.onePositive:
+        return
+
+    uvFaceHit = detectUvFaceHit((0,0,+10), (0,0,-10), 20, property="ground", xray=True)
+
+    print("hit",uvFaceHit)
+    context.owner.worldPosition = uvFaceHit.position
+    context.owner.alignAxisToVect(uvFaceHit.normal)
+</pre>
