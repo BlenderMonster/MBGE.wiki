@@ -1,0 +1,39 @@
+Provides access to the game logic settings.
+
+;KX_BLENDER_MULTITEX_MATERIAL 
+;KX_BLENDER_GLSL_MATERIAL 
+
+;width
+:The render window's width in pixels.
+
+;height
+:The render window's height in pixels.
+
+;fullScreen
+:True if the window is full screen.
+
+;displayWidth
+:The actual width of the physical display (e.g., the monitor) in Pixels (readonly).
+
+;displayHeight
+:The actual height of the physical display (e.g., the monitor) in Pixels (readonly).
+
+;materialMode()
+:The material mode to use for OpenGL rendering. Changes will only affect newly created scenes.
+
+:saveFrameBuffer(filename):
+: Saves the current frame buffer to an image file. The filename can include '//' to be relative, can include a '#' to include an incrementor)
+
+----
+Example
+<pre>
+mbge import logic
+from mutils import sensors
+
+def demonstrateMutil():
+    if not sensors.onePositive:
+        return
+
+    print("The wanted frame rate is", logic.frameRate)
+    print("The average frame rate is", logic.averageFrameRate)
+</pre>
