@@ -27,13 +27,16 @@ The repository includes a few demonstration files.
 
 ### Python packages
 
-MBGE and MUTIL be placed in your Python folders and linked to your .blend files via group: `\src\main\python\LinkedPythonFolder.blend\Group\LinkedPythonFolder`. You do not need to instantiate the group, but it would be saver to keep one at an hidden layer. With that linked group the Python packages `mbge` and `mutil` are available in the Python search path.
+MBGE and MUTIL can be placed in your Python folders or in separate folders. You link them to your .blend files via group: `\src\main\python\LinkedPythonFolder.blend\Group\LinkedPythonFolder`. You do not need to instantiate the group, but it would be saver to keep one at an hidden layer. With that linked group the Python packages `mbge` and `mutil` are available in the Python search path.
 <pre>
 import mbge
 import mutil
 </pre>
 
 This is the preferred way to use MBGE and MUTIL. It offers easy update on both package via GIT.
+
+Be aware to include the folders when distributing your game. When you do that ensure the paths of your .blend files are relative.
+
 
 ### Single blend file
 
