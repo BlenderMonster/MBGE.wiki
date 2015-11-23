@@ -22,3 +22,23 @@ You can find detailed online descriptions of each sub-module at the right naviga
 Checkout https://github.com/BlenderMonster/MBGE
 
 The repository includes a few demonstration files. 
+
+## Distribution
+
+### Python packages
+
+MBGE and MUTIL be placed in your Python folders and linked to your .blend files via group: `\src\main\python\LinkedPythonFolder.blend\Group\LinkedPythonFolder`. You do not need to instantiate the group, but it would be saver to keep one at an hidden layer. With that linked group the Python packages `mbge` and `mutil` are available in the Python search path.
+<pre>
+import mbge
+import mutil
+</pre>
+
+This is the preferred way to use MBGE and MUTIL. It offers easy update on both package via GIT.
+
+### Single blend file
+
+In case you want to distribute a single blend file, you do not need to manually copy all Python files into your .blend file. 
+
+You can append the group `src\main\blender\MBGE.blend\Group\MUTIL`. It includes `mbge`. Just in case you do not want `mutil` you can append group `src\main\blender\MBGE.blend\Group\MBGE`.
+
+Be aware updating your file with new versions of MBGE or MUTIL can cause some additional work.
