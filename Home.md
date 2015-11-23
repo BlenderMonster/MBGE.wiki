@@ -12,12 +12,13 @@ MUTIL combines calls to the MBGE to some often used functions. For example it pe
 
 MBGE and MUTIL come with Python documentation. 
 
-`import mutil`
-`print( help(mutil) )`
+<pre>
+import mutil
+print( help(mutil) )
+</pre>
 
 You can find detailed descriptions of each sub-module at the right navigation bar -->
 
 Checkout https://github.com/BlenderMonster/MBGE
 
 The repository includes a few demonstration files. 
-
