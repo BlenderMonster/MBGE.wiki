@@ -17,7 +17,7 @@ import mutil
 print( help(mutil) )
 </pre>
 
-You can find detailed descriptions of each sub-module at the right navigation bar -->
+You can find detailed online descriptions of each sub-module at the right navigation bar -->
 
 Checkout https://github.com/BlenderMonster/MBGE
 
