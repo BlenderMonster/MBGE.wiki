@@ -16,4 +16,5 @@ You can find detailed descriptions of each sub-module at the right navigation ba
 
 Checkout https://github.com/BlenderMonster/MBGE
 
+The repository includes a few demonstration files. 
 
