@@ -8,7 +8,7 @@ MBGE comes with Python documentation.
 
 ## MUTIL
 
-MUTIL combines calls to the MBGE to some often used functions. Such as sensor checks or actuator activation.
+MUTIL combines calls to the MBGE to some often used functions. For example it performs sensor checks or activates all acutators.
 
 Checkout https://github.com/BlenderMonster/MBGE
 
