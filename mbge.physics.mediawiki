@@ -12,7 +12,7 @@ including face detection.
 
 ;detectHit(start, towards, distance=0, **flags)
 ;detectFaceHit(start, towards, distance=0, **flags)
-;def detectUvFaceHit(self, sourcePosition, targetPosition, distance, **flags):
+;detectUvFaceHit(self, sourcePosition, targetPosition, distance, **flags):
 :Detects the cross point of an imaginary line from "start" towards "towards" and the first face the line crosses. The distance to measure can be modified via the "distance" parameter. If not set the measure ends at "towards". Returns an Hit/FaceHit/UvFaceHit object. 
 * property= property name that an hit object needs to have
 * normalDirection=NORMAL_TOWARDS_SOURCE or NORMAL_FACE_NORMAL
